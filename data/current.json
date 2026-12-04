@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-04T18:48:13.761Z",
-  "lastUpdated": "2026-12-04T18:48:13.761Z",
+  "timestamp": "2026-12-04T18:50:14.600Z",
+  "lastUpdated": "2026-12-04T18:50:14.600Z",
   "weather": {
     "temperature": 61,
     "feelsLike": 61,
     "humidity": 53,
     "pressure": "24.07",
     "windSpeed": 6,
-    "windGust": 10,
+    "windGust": 8,
     "windLull": 3,
-    "windDirection": 270,
+    "windDirection": 272,
     "heatIndex": 61,
     "windChill": 61,
     "dewPoint": 43,
@@ -18,8 +18,8 @@
     "stationPressure": "24.07",
     "pressureTrend": "steady",
     "uvIndex": 3,
-    "solarRadiation": 540,
-    "brightness": 64781,
+    "solarRadiation": 528,
+    "brightness": 63409,
     "airDensity": "0.982",
     "deltaT": "5.5",
     "precipitation": "0.00",
@@ -36,19 +36,19 @@
     "dataAvailable": true
   },
   "aircraft": {
-    "total": 294,
-    "commercial": 60,
-    "generalAviation": 228,
+    "total": 289,
+    "commercial": 58,
+    "generalAviation": 225,
     "lifeFlights": 1,
     "military": 6,
     "balloons": 0,
     "highestAltitude": 47000,
     "aircraftNearby": 0,
-    "totalObservations": 7328,
+    "totalObservations": 7268,
     "dataAvailable": true
   },
   "seismic": {
-    "totalObservations": 66,
+    "totalObservations": 67,
     "activeChannels": 4,
     "dataQuality": 100,
     "stationHealth": "Excellent",
@@ -57,19 +57,26 @@
     "stationCode": "R923A",
     "networkCode": "AM",
     "maxSamples": 36864,
-    "avgSamples": 32233,
+    "avgSamples": 32052,
     "sampleRate": 100,
     "recentEvents": 0,
     "totalHistoricalObservations": 1847293,
     "dataAvailable": true
   },
   "earthquakes": {
-    "totalToday": 0,
+    "totalToday": 1,
     "within10mi": 0,
     "within25mi": 0,
     "significantEvents": 0,
-    "largestMagnitude": 0,
-    "recentEvents": [],
+    "largestMagnitude": 1.51,
+    "recentEvents": [
+      {
+        "magnitude": 1.51,
+        "location": "6 km ENE of Calumet, Oklahoma",
+        "time": "2026-12-04T18:38:24.829Z",
+        "distance": "41.8"
+      }
+    ],
     "dataAvailable": true
   },
   "alerts": {
