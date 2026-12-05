@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-05T08:36:13.660Z",
-  "lastUpdated": "2026-12-05T08:36:13.660Z",
+  "timestamp": "2026-12-05T08:38:13.468Z",
+  "lastUpdated": "2026-12-05T08:38:13.468Z",
   "weather": {
     "temperature": 49,
     "feelsLike": 49,
     "humidity": 80,
     "pressure": "24.03",
-    "windSpeed": 0,
-    "windGust": 0,
+    "windSpeed": 1,
+    "windGust": 2,
     "windLull": 0,
-    "windDirection": 0,
+    "windDirection": 166,
     "heatIndex": 49,
     "windChill": 49,
     "dewPoint": 43,
@@ -36,19 +36,19 @@
     "dataAvailable": true
   },
   "aircraft": {
-    "total": 43,
-    "commercial": 15,
-    "generalAviation": 28,
+    "total": 44,
+    "commercial": 14,
+    "generalAviation": 30,
     "lifeFlights": 0,
     "military": 0,
     "balloons": 0,
     "highestAltitude": 47025,
     "aircraftNearby": 0,
-    "totalObservations": 918,
+    "totalObservations": 943,
     "dataAvailable": true
   },
   "seismic": {
-    "totalObservations": 60,
+    "totalObservations": 64,
     "activeChannels": 4,
     "dataQuality": 100,
     "stationHealth": "Excellent",
@@ -57,7 +57,7 @@
     "stationCode": "R923A",
     "networkCode": "AM",
     "maxSamples": 36992,
-    "avgSamples": 32971,
+    "avgSamples": 32958,
     "sampleRate": 100,
     "recentEvents": 0,
     "totalHistoricalObservations": 1847293,
@@ -71,7 +71,7 @@
     "largestMagnitude": 2.58,
     "recentEvents": [
       {
-        "magnitude": 2.17,
+        "magnitude": 2.18,
         "location": "7 km ENE of Calumet, Oklahoma",
         "time": "2026-12-05T08:32:25.958Z",
         "distance": "42.5"
