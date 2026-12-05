@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-05T01:00:17.420Z",
-  "lastUpdated": "2026-12-05T01:00:17.420Z",
+  "timestamp": "2026-12-05T01:02:14.135Z",
+  "lastUpdated": "2026-12-05T01:02:14.135Z",
   "weather": {
     "temperature": 55,
     "feelsLike": 55,
@@ -8,8 +8,8 @@
     "pressure": "24.05",
     "windSpeed": 4,
     "windGust": 5,
-    "windLull": 3,
-    "windDirection": 265,
+    "windLull": 4,
+    "windDirection": 273,
     "heatIndex": 55,
     "windChill": 55,
     "dewPoint": 45,
@@ -36,15 +36,15 @@
     "dataAvailable": true
   },
   "aircraft": {
-    "total": 179,
-    "commercial": 33,
+    "total": 180,
+    "commercial": 34,
     "generalAviation": 146,
     "lifeFlights": 2,
     "military": 0,
     "balloons": 0,
     "highestAltitude": 45025,
     "aircraftNearby": 0,
-    "totalObservations": 4404,
+    "totalObservations": 4510,
     "dataAvailable": true
   },
   "seismic": {
@@ -71,10 +71,10 @@
     "largestMagnitude": 2.58,
     "recentEvents": [
       {
-        "magnitude": 2.17,
-        "location": "6 km ENE of Calumet, Oklahoma",
-        "time": "2026-12-05T00:43:50.861Z",
-        "distance": "41.6"
+        "magnitude": 1.75,
+        "location": "6 km E of Calumet, Oklahoma",
+        "time": "2026-12-05T00:43:50.929Z",
+        "distance": "41.8"
       },
       {
         "magnitude": 2.58,
