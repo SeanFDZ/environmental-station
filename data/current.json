@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-06T07:38:13.686Z",
-  "lastUpdated": "2026-12-06T07:38:13.686Z",
+  "timestamp": "2026-12-06T07:40:13.412Z",
+  "lastUpdated": "2026-12-06T07:40:13.412Z",
   "weather": {
     "temperature": 56,
     "feelsLike": 56,
     "humidity": 93,
     "pressure": "24.05",
-    "windSpeed": 4,
-    "windGust": 6,
-    "windLull": 3,
-    "windDirection": 284,
+    "windSpeed": 3,
+    "windGust": 4,
+    "windLull": 2,
+    "windDirection": 308,
     "heatIndex": 56,
     "windChill": 56,
     "dewPoint": 54,
@@ -26,10 +26,10 @@
     "precipitationRate": "0.00",
     "precipitationLastHour": "0.04",
     "precipitationFinal": "0.04",
-    "lightningStrikes": 2,
+    "lightningStrikes": 1,
     "lightningStrikesLastHour": 137,
-    "lightningStrikesLast3Hours": 148,
-    "lightningLastDistance": 35,
+    "lightningStrikesLast3Hours": 149,
+    "lightningLastDistance": 40,
     "normalHigh": 52,
     "normalLow": 30,
     "normalPrecip": "0.10",
@@ -44,11 +44,11 @@
     "balloons": 0,
     "highestAltitude": 45000,
     "aircraftNearby": 0,
-    "totalObservations": 196,
+    "totalObservations": 171,
     "dataAvailable": true
   },
   "seismic": {
-    "totalObservations": 59,
+    "totalObservations": 63,
     "activeChannels": 4,
     "dataQuality": 100,
     "stationHealth": "Excellent",
@@ -57,7 +57,7 @@
     "stationCode": "R923A",
     "networkCode": "AM",
     "maxSamples": 36992,
-    "avgSamples": 32996,
+    "avgSamples": 32975,
     "sampleRate": 100,
     "recentEvents": 0,
     "totalHistoricalObservations": 1847293,
@@ -71,10 +71,10 @@
     "largestMagnitude": 2.18,
     "recentEvents": [
       {
-        "magnitude": 2.16,
+        "magnitude": 2.15,
         "location": "6 km ENE of Calumet, Oklahoma",
-        "time": "2026-12-06T06:38:31.423Z",
-        "distance": "41.6"
+        "time": "2026-12-06T06:38:31.459Z",
+        "distance": "41.8"
       },
       {
         "magnitude": 1.93,
