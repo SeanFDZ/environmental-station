@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-15T21:26:53.261Z",
-  "lastUpdated": "2026-12-15T21:26:53.261Z",
+  "timestamp": "2026-12-15T21:28:53.333Z",
+  "lastUpdated": "2026-12-15T21:28:53.333Z",
   "weather": {
     "temperature": 53,
     "feelsLike": 53,
     "humidity": 30,
     "pressure": "24.05",
     "windSpeed": 11,
-    "windGust": 17,
-    "windLull": 7,
-    "windDirection": 285,
+    "windGust": 13,
+    "windLull": 5,
+    "windDirection": 283,
     "heatIndex": 53,
     "windChill": 53,
     "dewPoint": 22,
@@ -18,8 +18,8 @@
     "stationPressure": "24.05",
     "pressureTrend": "steady",
     "uvIndex": 1,
-    "solarRadiation": 262,
-    "brightness": 31438,
+    "solarRadiation": 257,
+    "brightness": 30802,
     "airDensity": "0.996",
     "deltaT": "7.6",
     "precipitation": "0.00",
@@ -36,19 +36,19 @@
     "dataAvailable": true
   },
   "aircraft": {
-    "total": 227,
-    "commercial": 38,
-    "generalAviation": 184,
+    "total": 232,
+    "commercial": 39,
+    "generalAviation": 187,
     "lifeFlights": 2,
-    "military": 5,
+    "military": 6,
     "balloons": 0,
     "highestAltitude": 47000,
     "aircraftNearby": 4,
-    "totalObservations": 5194,
+    "totalObservations": 5219,
     "dataAvailable": true
   },
   "seismic": {
-    "totalObservations": 52,
+    "totalObservations": 48,
     "activeChannels": 4,
     "dataQuality": 100,
     "stationHealth": "Excellent",
@@ -57,19 +57,26 @@
     "stationCode": "R923A",
     "networkCode": "AM",
     "maxSamples": 36992,
-    "avgSamples": 33509,
+    "avgSamples": 33491,
     "sampleRate": 100,
     "recentEvents": 0,
     "totalHistoricalObservations": 1847293,
     "dataAvailable": true
   },
   "earthquakes": {
-    "totalToday": 0,
+    "totalToday": 1,
     "within10mi": 0,
     "within25mi": 0,
     "significantEvents": 0,
-    "largestMagnitude": 0,
-    "recentEvents": [],
+    "largestMagnitude": 2.33,
+    "recentEvents": [
+      {
+        "magnitude": 2.33,
+        "location": "9 km ENE of Calumet, Oklahoma",
+        "time": "2026-12-15T21:26:30.025Z",
+        "distance": "43.0"
+      }
+    ],
     "dataAvailable": true
   },
   "alerts": {
