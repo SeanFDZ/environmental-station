@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-19T08:34:52.487Z",
-  "lastUpdated": "2026-12-19T08:34:52.487Z",
+  "timestamp": "2026-12-19T08:36:52.587Z",
+  "lastUpdated": "2026-12-19T08:36:52.587Z",
   "weather": {
     "temperature": 29,
     "feelsLike": 29,
@@ -8,8 +8,8 @@
     "pressure": "23.99",
     "windSpeed": 2,
     "windGust": 2,
-    "windLull": 2,
-    "windDirection": 337,
+    "windLull": 1,
+    "windDirection": 349,
     "heatIndex": 29,
     "windChill": 29,
     "dewPoint": 22,
@@ -36,19 +36,19 @@
     "dataAvailable": true
   },
   "aircraft": {
-    "total": 61,
+    "total": 60,
     "commercial": 13,
-    "generalAviation": 48,
+    "generalAviation": 47,
     "lifeFlights": 0,
     "military": 0,
     "balloons": 0,
     "highestAltitude": 45025,
     "aircraftNearby": 2,
-    "totalObservations": 1362,
+    "totalObservations": 1366,
     "dataAvailable": true
   },
   "seismic": {
-    "totalObservations": 38,
+    "totalObservations": 39,
     "activeChannels": 4,
     "dataQuality": 100,
     "stationHealth": "Excellent",
@@ -57,7 +57,7 @@
     "stationCode": "R923A",
     "networkCode": "AM",
     "maxSamples": 36992,
-    "avgSamples": 31710,
+    "avgSamples": 31416,
     "sampleRate": 100,
     "recentEvents": 0,
     "totalHistoricalObservations": 1847293,
