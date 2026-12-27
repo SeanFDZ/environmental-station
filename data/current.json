@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-27T06:16:53.023Z",
-  "lastUpdated": "2026-12-27T06:16:53.023Z",
+  "timestamp": "2026-12-27T06:18:52.670Z",
+  "lastUpdated": "2026-12-27T06:18:52.670Z",
   "weather": {
     "temperature": 36,
     "feelsLike": 33,
-    "humidity": 77,
+    "humidity": 78,
     "pressure": "24.00",
     "windSpeed": 4,
     "windGust": 5,
-    "windLull": 2,
-    "windDirection": 66,
+    "windLull": 3,
+    "windDirection": 75,
     "heatIndex": 36,
     "windChill": 33,
     "dewPoint": 30,
@@ -21,7 +21,7 @@
     "solarRadiation": 0,
     "brightness": 1,
     "airDensity": "1.028",
-    "deltaT": "1.6",
+    "deltaT": "1.5",
     "precipitation": "0.00",
     "precipitationRate": "0.00",
     "precipitationLastHour": "0.00",
@@ -36,15 +36,15 @@
     "dataAvailable": true
   },
   "aircraft": {
-    "total": 73,
+    "total": 71,
     "commercial": 23,
-    "generalAviation": 50,
+    "generalAviation": 48,
     "lifeFlights": 1,
     "military": 0,
     "balloons": 0,
     "highestAltitude": 41025,
     "aircraftNearby": 3,
-    "totalObservations": 2019,
+    "totalObservations": 1985,
     "dataAvailable": true
   },
   "seismic": {
