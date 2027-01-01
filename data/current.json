@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-01T07:58:52.400Z",
-  "lastUpdated": "2027-01-01T07:58:52.400Z",
+  "timestamp": "2027-01-01T08:00:53.170Z",
+  "lastUpdated": "2027-01-01T08:00:53.170Z",
   "weather": {
     "temperature": 39,
     "feelsLike": 39,
@@ -21,7 +21,7 @@
     "solarRadiation": 0,
     "brightness": 0,
     "airDensity": "1.022",
-    "deltaT": "1.2",
+    "deltaT": "1.1",
     "precipitation": "0.00",
     "precipitationRate": "0.00",
     "precipitationLastHour": "0.00",
@@ -44,11 +44,11 @@
     "balloons": 0,
     "highestAltitude": 39000,
     "aircraftNearby": 0,
-    "totalObservations": 449,
+    "totalObservations": 452,
     "dataAvailable": true
   },
   "seismic": {
-    "totalObservations": 45,
+    "totalObservations": 41,
     "activeChannels": 4,
     "dataQuality": 100,
     "stationHealth": "Excellent",
@@ -57,7 +57,7 @@
     "stationCode": "R923A",
     "networkCode": "AM",
     "maxSamples": 36992,
-    "avgSamples": 33229,
+    "avgSamples": 33280,
     "sampleRate": 100,
     "recentEvents": 0,
     "totalHistoricalObservations": 1847293,
